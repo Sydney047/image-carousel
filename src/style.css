@@ -1,0 +1,83 @@
+:root {
+    background-image: linear-gradient( to right, #021373, #020f59, #010b40, #010626);
+}
+@font-face {
+    font-family: 'customFont';
+    src: url('./fonts/berkshireswash-regular-webfont.woff');
+}
+
+.container {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+.header {
+    position: relative;
+    /* left: 6ch; */
+    font-family: 'customFont';
+    font-size: 3rem;
+    color: #01889f;
+}
+.contentHolder {
+    display: flex;
+    flex-direction: column;
+    gap: 4ch;
+    justify-content: center;
+    align-items: center;
+    position: relative; 
+    margin-top: 3ch;
+    width: 50vw;
+    height: 50vh;
+    background-color: rgb(169, 170, 169, .1);
+    /* border: 3px solid rgb(16, 16, 16, .4); */
+    border-radius: 2rem;
+}
+.contentHolder > button {
+    position: absolute;
+    y: -50%;
+    font-size: 2rem;
+    background-color: #020f59;
+    color: #a47dabce;
+    border: none;
+    border-radius: .1rem .6rem .6rem .1rem;
+}
+.contentHolder > button:hover, .contentHolder > button:focus {
+    opacity: .4;
+    cursor: pointer;
+    background-color: black;
+    color: whitesmoke;
+}
+.contentHolder > #prevBtn {
+    left: 0;
+}
+.contentHolder > #nextBtn {
+    right: 0;
+    background-color: #010b40;
+    border-radius: .6rem .1rem .1rem .6rem;
+}
+.contentHolder > #nextBtn:hover, .contentHolder > #nextBtn:focus {
+    opacity: .7;
+}
+.content {
+    width: 30vw;
+    height: 70%;
+    background-color: rgb(107, 117, 108, .4);
+    border-radius: 1rem;
+    display: none;
+}
+.showing {
+    x: 50%;
+    y: 50%;
+    display: block;
+}
+.imgNumber {
+    display: flex;
+    background-color: #020f59;
+    color: #a47dabce;
+    font-family: 'customFont';
+    font-size: 2rem;
+    width: 13vw;
+    padding: .2rem;
+    justify-content: center;
+    border-radius: 2rem;
+}
